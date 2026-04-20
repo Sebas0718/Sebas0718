@@ -1,15 +1,7 @@
-# ¡Hola! Soy Sebastián
+# ¡Hola!
 
 ### 🚀 Sobre mí
-Soy un estudiante de **Ingeniería en Computación** en el **Instituto Tecnológico de Costa Rica**. Actualmente estoy enfocado en mejorar mis habilidades en **** y contribuir a proyectos de código abierto.
-
-- 🔭 **Actualmente trabajando en:** Pasar el tercer semestre
-- 🌱 **Aprendiendo:** Desarrollo backend utilizando .NET y EF Core
-- 👯 **Busco colaborar en:** Proyectos de 
-- 💬 **Pregúntame sobre:** [Tus temas de dominio: ej. JavaScript, arquitectura de software o café]
-- ⚡ **Dato curioso:** [Algo divertido sobre ti: ej. "Puedo resolver un cubo Rubik en 1 minuto" o "He viajado a 10 países"]
-
----
+Soy un estudiante de **Ingeniería en Computación** en el **Instituto Tecnológico de Costa Rica**. Actualmente estoy enfocado en mejorar mis habilidades en programación Full-Stack  y contribuir a proyectos de código abierto.
 
 ### 🛠️ Tecnologías y Herramientas
 
@@ -29,6 +21,6 @@ Soy un estudiante de **Ingeniería en Computación** en el **Instituto Tecnológ
 
 ### 📫 Cómo contactarme
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077b5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/[TU_LINKEDIN])
-[![Twitter](https://img.shields.io/badge/-Twitter-1da1f2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/[TU_TWITTER])
+[![Correo](https://img.shields.io/badge/-Twitter-1da1f2?style=flat&logo=twitter&logoColor=white)](schaves0707@gmail.com)
 
 ---
